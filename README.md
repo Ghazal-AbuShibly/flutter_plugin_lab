@@ -36,3 +36,6 @@ and usage of external plugins.
 - Flutter
 - Dart
 - Visual Studio Code
+
+## GitHub Repository
+[View Project on GitHub](https://github.com/Ghazal-AbuShibly/flutter_plugin_lab)
